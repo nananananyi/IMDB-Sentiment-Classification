@@ -54,6 +54,22 @@ PyTorch CUDA 版本，具体实验环境见 configs/environment.json。
 在其他计算机上复现实验时，须将 Notebook 中的
 ROOT 及绝对文件保存路径修改为实际项目目录。
 
+### 核心代码文件对应说明
+
+| 功能模块 | 对应代码文件 |
+|---|---|
+| 文本预处理 | src/preprocess.py |
+| 数据编码与加载 | src/deep_data.py |
+| 深度学习模型定义 | src/deep_models.py |
+| 模型训练 | src/train_deep.py |
+| 基线模型训练 | 03_TFIDF_LR基线模型.ipynb |
+| 模型评估与误差分析 | 07_最终测试与结果分析.ipynb |
+| 情感分类预测 | src/predict.py |
+| 独立桌面演示 | demo.py |
+
+本项目采用 Python 模块与 Jupyter Notebook 相结合的方式组织代码。
+模型评估功能集中在 07 号 Notebook 中实现，因此未单独设置 evaluate.py。
+
 ## 6. 最终实验结果
 
 最佳模型：三模型加权软投票融合
