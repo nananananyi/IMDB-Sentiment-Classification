@@ -90,3 +90,19 @@ python src/predict.py "This movie is absolutely amazing."
 
 原始数据及模型权重可通过数据下载、
 实验复现或单独提交的模型文件获取。
+
+###9. 桌面交互界面
+
+本项目使用 Tkinter 实现独立的情感分类演示界面。
+
+在项目根目录执行：
+
+```bash
+python demo.py
+```
+
+系统自动加载已训练的模型，支持自定义英文电影评论输入、
+各模型情感概率展示、加权融合预测及推理耗时显示。
+
+运行前需确保 checkpoints/ 和 configs/ 中的相关文件完整，
+无需重新训练模型。
