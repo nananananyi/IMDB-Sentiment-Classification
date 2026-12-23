@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 数据集
+data/raw/
+data/processed/
+
+# 模型权重（另行提交或通过训练生成）
+checkpoints/
+
+# 包含完整评论内容的实验文件
+results/error_examples.csv
+results/fusion_errors.csv
+results/test_predictions.csv
+
+# 编辑器及环境
+.vscode/
+.idea/
+.venv/
+.env

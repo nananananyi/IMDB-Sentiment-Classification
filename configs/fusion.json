@@ -1,0 +1,18 @@
+{
+    "method": "Weighted Soft Voting",
+    "models": [
+        "TF-IDF + LR",
+        "TextCNN_word2vec",
+        "BiGRU_word2vec"
+    ],
+    "weights": [
+        0.5,
+        0.25,
+        0.25
+    ],
+    "threshold": 0.5,
+    "selection_metric": "Macro-F1",
+    "tie_break_metric": "AUC",
+    "selection_dataset": "validation",
+    "best_val_macro_f1": 0.9080725204447571
+}

@@ -1,0 +1,16 @@
+{
+    "model": "TextCNN",
+    "run_name": "TextCNN_random",
+    "seed": 42,
+    "embedding": "random",
+    "vocab_size": 30000,
+    "embedding_dim": 100,
+    "batch_size": 64,
+    "initial_lr": 0.001,
+    "max_epochs": 6,
+    "dropout": 0.3,
+    "weight_decay": 0.0001,
+    "early_stopping_patience": 3,
+    "best_epoch": 6,
+    "best_val_macro_f1": 0.8603916212246264
+}
